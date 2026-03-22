@@ -1,0 +1,17 @@
+{
+  "name": "ai-news-aggregator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Central aggregator for AI news from multiple sources",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "run-now": "node index.js --run-now"
+  },
+  "dependencies": {
+    "axios": "^1.7.3",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "ollama": "^0.5.14"
+  }
+}
